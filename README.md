@@ -249,10 +249,10 @@ The project is being developed incrementally.
 - [x] Development of an ANN for pump state classification.
 - [x] Development of an LSTM for soil moisture forecasting.
 - [x] Initial model evaluation and comparison with a baseline.
-- [ ] Development of the sensor data simulator.
-- [ ] Establish communication with ThingsBoard Cloud.
-- [ ] Configure telemetry storage and dashboards.
-- [ ] Integrate machine learning predictions into the cloud platform.
+- [x] Development of the sensor data simulator.
+- [x] Establish communication with ThingsBoard Cloud.
+- [ ] Configure telemetry storage and dashboards. (In progress)
+- [x] Integrate machine learning predictions into the cloud platform.
 - [ ] Implement physical sensor acquisition using the ESP32.
 - [ ] Validate the complete system using real sensor measurements.
 - [ ] Evaluate the predictive capabilities under real operating conditions.
