@@ -1,6 +1,4 @@
-import pypandoc
-
-readme = r"""# Smart Plant 🌱
+# Smart Plant 🌱
 
 **An IoT-based smart plant monitoring and predictive irrigation system.**
 
@@ -345,8 +343,3 @@ See the [LICENSE](LICENSE) file for more information.
 ---
 
 **Smart Plant — Combining IoT and Machine Learning for Predictive Plant Monitoring.**
-"""
-
-output_path = "/mnt/data/README_updated.md"
-pypandoc.convert_text(readme, "md", format="md", outputfile=output_path, extra_args=["--standalone"])
-print(f"Created: {output_path}")
